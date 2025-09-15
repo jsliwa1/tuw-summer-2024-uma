@@ -32,5 +32,3 @@ W tym projekcie odpowiedzialny byłem za implementację klasyfikatora oraz przet
 - Jakość predykcji bywa **bardziej niestabilna** dla małych głębokości,  
 - Wraz ze wzrostem maksymalnej głębokości, jakość predykcji **zbliża się do klasycznego drzewa**,  
 - Mechanizm ruletki może zwiększać różnorodność podziałów, co potencjalnie przydaje się w **modelach zespołowych** (np. lasach losowych).   
-
-Politechnika Warszawska, 2024
