@@ -1,8 +1,8 @@
 # Roulette Decision Tree Classifier
 
 ## Autorzy
-- **Radosław Makowski**  
-- **Jakub Śliwa** 
+- Radosław Makowski
+- Jakub Śliwa
 
 ## Opis projektu
 Projekt został zrealizowany w ramach kursu **Uczenie Maszynowe** w semestrze letnim roku 2024.  
